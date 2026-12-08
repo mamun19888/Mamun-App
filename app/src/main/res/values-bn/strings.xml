@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">কথন (KOTHON)</string>
+    <string name="app_name_bengali">কথন</string>
+    <string name="app_tagline_bn">কথা হোক সীমাহীন।</string>
+    <string name="app_tagline_en">CONNECT BEYOND LIMITS.</string>
+    <string name="nav_home">হোম</string>
+    <string name="nav_keypad">কিপ্যাড</string>
+    <string name="nav_recents">সাম্প্রতিক</string>
+    <string name="nav_contacts">পরিচিতি</string>
+    <string name="nav_settings">সেটিংস</string>
+    <string name="channel_incoming_calls">আগত SIP কল</string>
+    <string name="channel_active_call">চলমান SIP কল</string>
+    <string name="channel_sip_status">SIP রেজিস্ট্রেশন অবস্থা</string>
+</resources>

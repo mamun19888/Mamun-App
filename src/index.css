@@ -1,0 +1,83 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-display: "Plus Jakarta Sans", "Noto Sans Bengali", system-ui, sans-serif;
+    --font-body: "DM Sans", "Noto Sans Bengali", system-ui, sans-serif;
+    --font-bengali: "Noto Sans Bengali", system-ui, sans-serif;
+    --font-mono: "JetBrains Mono", ui-monospace, monospace;
+    --kothon-accent: #36D9E8;
+    --kothon-accent-contrast: #081426;
+  }
+
+  html {
+    -webkit-tap-highlight-color: transparent;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overscroll-behavior-y: contain;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-bengali {
+  font-family: var(--font-bengali);
+}
+
+.font-mono-code {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* KOTHON Subtle Glassmorphism Surfaces (Battery-conscious, no heavy blur stack) */
+.kothon-glass {
+  background: rgba(255, 255, 255, 0.88);
+  border: 1px solid rgba(15, 23, 42, 0.09);
+  box-shadow: 0 8px 28px -12px rgba(8, 20, 38, 0.12);
+}
+
+.dark .kothon-glass {
+  background: linear-gradient(155deg, rgba(18, 35, 62, 0.9) 0%, rgba(16, 30, 53, 0.82) 100%);
+  border: 1px solid rgba(199, 210, 224, 0.14);
+  box-shadow: 0 12px 32px -12px rgba(2, 8, 20, 0.65);
+}
+
+.kothon-glass-elevated {
+  background: rgba(255, 255, 255, 0.94);
+  border: 1px solid rgba(39, 139, 255, 0.18);
+  box-shadow: 0 14px 36px -12px rgba(8, 20, 38, 0.16);
+}
+
+.dark .kothon-glass-elevated {
+  background: linear-gradient(155deg, rgba(22, 43, 76, 0.95) 0%, rgba(16, 30, 53, 0.92) 100%);
+  border: 1px solid rgba(54, 217, 232, 0.24);
+  box-shadow: 0 16px 40px -12px rgba(2, 8, 20, 0.78);
+}
+
+.pb-safe {
+  padding-bottom: max(0.35rem, env(safe-area-inset-bottom));
+}
+
+.pt-safe {
+  padding-top: env(safe-area-inset-top);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
